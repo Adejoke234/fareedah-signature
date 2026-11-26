@@ -1,16 +1,62 @@
-# React + Vite
+# Fareedah Signature
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fashion e-commerce website for **Fareedah Signature**, a bags, shoes, slippers and jewellery store in Osogbo, Iree and Igbajo, Osun State, Nigeria.
 
-Currently, two official plugins are available:
+**Live website:** https://fareedah-signature.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## The problem
 
-## React Compiler
+The business sold mainly through WhatsApp and Instagram. Customers had to message repeatedly to ask about prices, colours, sizes and availability.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## The solution
 
-## Expanding the ESLint configuration
+A fast, mobile-friendly catalogue where customers can browse every product and enquire on WhatsApp with one tap, plus a private dashboard where the owner manages products herself, without needing a developer.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+**For customers**
+- Browse products by category: Bags, Shoes, Slippers and Jewellery
+- Search products by name and filter by category
+- Product details popup with multiple photos, price, colours, sizes and description
+- "Ask on WhatsApp" button that opens a chat with the product name, price and photo already written
+- Sold-out products are clearly marked
+- Responsive design with a mobile menu
+
+**For the business owner**
+- Private dashboard (Sanity Studio) that works on phone and laptop
+- Add, edit and delete products, and upload photos
+- Set prices, sizes and colours, and mark items as sold out
+- Changes appear on the website instantly
+
+## Tech stack
+
+- **React** (Vite)
+- **Tailwind CSS v4**
+- **Sanity** (headless CMS for the dashboard)
+- **Netlify** (hosting)
+
+## What I learned
+
+- Building reusable React components and managing state with `useState` and `useEffect`
+- Filtering and searching data with `.filter()` and `.map()`
+- Connecting a React front end to a headless CMS and querying it with GROQ
+- Writing a script to migrate existing products into the CMS
+- Accessibility: semantic HTML, labels, keyboard support and the native `<dialog>` element
+- Designing around a real client's brand colours and needs
+
+## Run it locally
+
+Website:
+
+    npm install
+    npm run dev
+
+Dashboard:
+
+    cd studio
+    npm install
+    npm run dev
+
+## Author
+
+Built by **Nabilat Ajoke**, frontend developer.
