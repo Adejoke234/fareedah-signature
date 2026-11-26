@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush: #FFF1F6;
+  --color-pink: #B8005A;
+  --color-pink-dark: #8F0046;
+  --color-charcoal: #211B20;
+  --color-gold: #C49A45;
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+body {
+  margin: 0;
+  background-color: #FFFFFF;
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+}
